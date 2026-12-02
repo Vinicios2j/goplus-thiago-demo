@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- Ferramenta de desenvolvimento (não entra no build): renderiza a pose final da cena para gerar o pôster. -->
+<html lang="pt-BR"><head><meta charset="utf-8"><title>render</title>
+<style>html,body{margin:0;background:transparent}#stage{position:relative;width:var(--w);height:var(--h)}</style>
+</head><body><div id="stage"></div><div id="hero"></div>
+<script type="module">
+  import { mountHeroScene } from '/src/scene/hero-scene.ts';
+  const p = new URLSearchParams(location.search);
+  const stage = document.getElementById('stage');
+  if (p.get('bg')) document.body.style.background = 'radial-gradient(60% 55% at 50% 58%, #24385f 0%, #0d1830 70%), #0b1426';
+  stage.style.width = (p.get('w') || 1600) + 'px';
+  stage.style.height = (p.get('h') || 1000) + 'px';
+  await mountHeroScene(stage, document.getElementById('hero'), { static: true, quality: 'high' });
+  window.__ready = true;
+</script></body></html>

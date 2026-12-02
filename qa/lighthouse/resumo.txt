@@ -1,0 +1,6 @@
+home-mobile {"performance":99,"accessibility":100,"best-practices":100,"seo":63} LCP 2.0 s CLS 0 TBT 60 ms FCP 0.9 s
+home-desktop {"performance":100,"accessibility":100,"best-practices":100,"seo":63} LCP 0.4 s CLS 0 TBT 0 ms FCP 0.3 s
+home-3d-forcado-mobile {"performance":59,"accessibility":100,"best-practices":100,"seo":63} LCP 3.7 s CLS 0 TBT 7,810 ms FCP 0.9 s
+home-3d-forcado-desktop {"performance":68,"accessibility":100,"best-practices":100,"seo":63} LCP 0.9 s CLS 0 TBT 2,090 ms FCP 0.3 s
+privacidade-mobile {"performance":100,"accessibility":100,"best-practices":100,"seo":63} LCP 0.9 s CLS 0 TBT 0 ms FCP 0.9 s
+lighthouse 13.6.0

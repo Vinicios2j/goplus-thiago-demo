@@ -1,0 +1,9 @@
+node_modules
+dist
+test-results
+playwright-report
+qa/lighthouse/*.json
+.env.local
+dist-prod
+coverage
+dist-pages

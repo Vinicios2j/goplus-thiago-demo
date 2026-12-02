@@ -1,0 +1,42 @@
+Rodada final 01/12/2026 23:46
+== typecheck
+OK
+== lint
+OK
+== unit
+ Test Files  2 passed (2)
+      Tests  18 passed (18)
+== build
+✓ built in 977ms
+== e2e
+  ✓   3 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em tablet-768px sem rolagem horizontal e com CTAs visíveis (477ms)
+  ✓   1 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em 1440px sem rolagem horizontal e com CTAs visíveis (572ms)
+  ✓   4 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em 360px sem rolagem horizontal e com CTAs visíveis (954ms)
+  ✓   2 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em 1920px sem rolagem horizontal e com CTAs visíveis (1.9s)
+  ✓   5 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em 390px sem rolagem horizontal e com CTAs visíveis (1.7s)
+  ✓   6 [demo] › tests/e2e/site.spec.ts:10:5 › responsividade › home em 430px sem rolagem horizontal e com CTAs visíveis (1.6s)
+  ✓   7 [demo] › tests/e2e/site.spec.ts:29:1 › GL por software (SwiftShader do teste) mantém o pôster e não baixa o Three.js (3.3s)
+  ✓   9 [demo] › tests/e2e/site.spec.ts:51:1 › menu móvel acessível: abre, fecha com Esc e com link (2.2s)
+  ✓   8 [demo] › tests/e2e/site.spec.ts:40:1 › cena 3D carrega sob demanda e fica ativa (2.6s)
+  ✓  10 [demo] › tests/e2e/site.spec.ts:72:1 › CTAs de segmento e plano pré-selecionam o formulário (4.3s)
+  ✓  12 [demo] › tests/e2e/site.spec.ts:115:5 › páginas legais e 404 › /privacidade/ funciona com acesso direto e recarregamento (3.0s)
+  ✓  11 [demo] › tests/e2e/site.spec.ts:86:1 › todos os links internos respondem 200 (3.5s)
+  ✓  15 [demo] › tests/e2e/site.spec.ts:132:3 › páginas legais e 404 › caminho inexistente devolve a página 404 (952ms)
+  ✓  13 [demo] › tests/e2e/site.spec.ts:115:5 › páginas legais e 404 › /cookies/ funciona com acesso direto e recarregamento (4.5s)
+  ✓  17 [demo] › tests/e2e/site.spec.ts:161:3 › cotação › regressão QA-001: corrigir o campo e clicar em enviar funciona de primeira (1.9s)
+  ✓  16 [demo] › tests/e2e/site.spec.ts:142:3 › cotação › erros acessíveis ao enviar vazio (3.2s)
+  ✓  18 [demo] › tests/e2e/site.spec.ts:171:3 › cotação › rejeita caracteres de controle, HTML e respeita o tamanho máximo (2.5s)
+  ✓  14 [demo] › tests/e2e/site.spec.ts:115:5 › páginas legais e 404 › /termos/ funciona com acesso direto e recarregamento (6.6s)
+  ✓  19 [demo] › tests/e2e/site.spec.ts:183:3 › cotação › prévia da mensagem no modo demo, sem envio e sem vazar dados (8.2s)
+  ✓  20 [demo] › tests/e2e/site.spec.ts:223:1 › reduced-motion: sem 3D, pôster estático e conteúdo visível (7.7s)
+  ✓  21 [demo] › tests/e2e/site.spec.ts:244:1 › sem WebGL: fallback estático e cotação funcionando (11.8s)
+  ✓  22 [demo] › tests/e2e/site.spec.ts:266:1 › modo econômico desliga a cena e lembra a preferência (11.3s)
+  ✓  23 [demo] › tests/e2e/site.spec.ts:281:1 › navegação por teclado: skip link, foco visível, FAQ e formulário (7.9s)
+  ✓  25 [demo] › tests/e2e/site.spec.ts:332:1 › SEO básico no modo demo (4.5s)
+  ✓  27 [prod] › tests/e2e/prod.spec.ts:27:1 › produção: robots e sitemap com o domínio configurado (58ms)
+  ✓  24 [demo] › tests/e2e/site.spec.ts:309:1 › segurança: CSP e cabeçalhos sem violações nem requisições externas (10.3s)
+  ✓  26 [prod] › tests/e2e/prod.spec.ts:5:1 › produção: link real do WhatsApp só após a prévia, sem abrir sozinho (2.7s)
+  27 passed (39.0s)
+== audit
+found 0 vulnerabilities
+found 0 vulnerabilities

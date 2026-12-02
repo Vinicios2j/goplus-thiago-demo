@@ -1,0 +1,13 @@
+{
+  "name": "Thiago Azevedo · Consultor Gol Plus",
+  "short_name": "Thiago Gol Plus",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#0B1426",
+  "theme_color": "#0B1426",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
