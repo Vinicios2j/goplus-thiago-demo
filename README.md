@@ -98,3 +98,10 @@ qa/                  relatórios, evidências, screenshots e Lighthouse
 - [ ] Rodar `npm run test:e2e` e o Lighthouse na URL final.
 
 Veja também: `CONTENT_VALIDATION.md`, `PRIVACY_INVENTORY.md`, `ASSET_LICENSES.md` e `QA_REPORT.md`.
+
+## Publicação no GitHub Pages (demonstração)
+
+- Endereço: https://vinicios2j.github.io/goplus-thiago-demo/
+- O Pages é servido pelo branch `gh-pages` (Settings → Pages → Deploy from a branch → `gh-pages` / root). O `main` tem só o código-fonte.
+- Para republicar depois de alterar o site: `npm run deploy:pages`. O comando gera o build em modo demonstração no subcaminho `/goplus-thiago-demo/` e envia esse build para o `gh-pages`.
+- Os cabeçalhos de segurança de `public/_headers` não valem no GitHub Pages, porque ele não aceita cabeçalhos personalizados. Valem na hospedagem definitiva (Netlify, Cloudflare Pages e similares).
